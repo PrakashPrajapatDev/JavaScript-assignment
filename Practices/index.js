@@ -1363,33 +1363,135 @@
 //     console.log("Final Payable Amount => ", grandTotal);
 // }
 
-const attendance = [
-    ["Jenil", ["P", "P", "A", "P", "P"]],
-    ["Mahir", ["P", "A", "P", "P", "A"]],
-    ["Yashvi", ["P", "P", "P", "P", "P"]],
-    ["Arjun", ["A", "A", "P", "P", "A"]]
-];
-let highestAttendence = 0;
-let topAttendence = ""
-for(let i=0; i<=attendance.length-1; i++){
-    let stName = attendance[i][0];
-    let stAttendence = attendance[i][1];
-    let c1=0
-    let c2=0;
-    for(let j=0; j<=stAttendence.length-1; j++){
-        stAttendence[j]=="P" ? c1++ : c2++;
+// const attendance = [
+//     ["Jenil", ["P", "P", "A", "P", "P"]],
+//     ["Mahir", ["P", "A", "P", "P", "A"]],
+//     ["Yashvi", ["P", "P", "P", "P", "P"]],
+//     ["Arjun", ["A", "A", "P", "P", "A"]]
+// ];
+// let highestAttendence = 0;
+// let topAttendence = ""
+// for(let i=0; i<=attendance.length-1; i++){
+//     let stName = attendance[i][0];
+//     let stAttendence = attendance[i][1];
+//     let c1=0
+//     let c2=0;
+//     for(let j=0; j<=stAttendence.length-1; j++){
+//         stAttendence[j]=="P" ? c1++ : c2++;
+//     }
+//     let attPercentage = (c1/(c1+c2)) * 100;
+//     if(attPercentage>highestAttendence){
+//         highestAttendence = attPercentage
+//         topAttendence = stName;
+//     }
+//     let status = attPercentage>=75 ? "Good" : "Low attendence";
+//     console.log("Name => ", stName);
+//     console.log("Present => ", c1);
+//     console.log("Absent => ", c2);
+//     console.log("Attendance => ", attPercentage);
+//     console.log("Status => ", status);
+//     console.log("----------------")
+// }
+// console.log("Highest Attendence => ", topAttendence)
+
+// const student = {
+//     name : "Prakash Dev",
+//     Age : 18,
+//     "last name" : "Prajapat",
+//     email : "Prakash.Prajapat.cg@gmail.com"
+// }
+// console.log(student.name);
+// console.log(student.Age);
+// console.log(student["last name"]);
+// let key = "email";
+// console.log(student[key])
+
+// let car1 = {
+//     brand : "TATA",
+//     model : "Nexon",
+//     year : 2026
+// }
+// let car2 = new Object();
+//   car2.brand = "TATA";
+//    car2.model = "Nexon";
+//   car2.year = 2027
+// console.log(car1)
+
+// const student = {
+//     name: "Prakash Dev",
+//     age: 18
+// };
+// student.course = "CSE";
+// student["batch"] = "2025";
+// student["email => "] = "Prakash.Prajapat.cg@gmail.com";
+// student["Total % => "] = 98;
+// student["Semester => "] = 1;
+// let keyName = "behaviour";
+// student[keyName] = "V.Good";
+// console.log(student);
+
+// const person = {};
+// person.name = "Prakash";
+// person.age = 18;
+// person.city = "Nagaur";
+// console.log(person);
+
+// const person = {};
+// person.name = "Prakash";
+// person.age = 18;
+// person.city = "Nagaur";
+// person["full name"] = "Prakash Dev";
+// console.log(person);
+
+// const student = {
+//     name: "Prakash",
+//     age: 18,
+//     course: "CSE"
+// };
+// student.age = 19;
+// student["name"] = "Prakash Dev";
+// console.log(student);
+
+
+// const student = {
+//     name: "Prakash",
+//     age: 18,
+//     course: "JavaScript"
+// };
+// console.log("Before => ", student);
+// student.age = 19;
+// student["name"] = "Prakash Dev";
+// console.log("After => ", student);
+
+// student.course = "Python";
+// console.log("Course => ", student.course)
+
+// const student = {
+//     name: "Prakash Dev",
+//     age: 18,
+//     course: "CSE"
+// };
+// delete student.age;
+// console.log(student);   
+
+// const studentRecord = {
+//     name: "Prakash Dev",
+//     age: 18,
+//     course: "JavaScript"
+// };
+// delete studentRecord.age;
+// console.log(studentRecord);
+
+const course = {
+    title: "JavaScript",
+    duration: 30,
+    topics: ["Basics", "Functions", "Scope", "Arrays"],
+    instructor: {
+        name: "Prakash Dev",
+        experience: 12
+    },
+    getInfo: function() {
+        return this.title + " by " + this.instructor.name;
     }
-    let attPercentage = (c1/(c1+c2)) * 100;
-    if(attPercentage>highestAttendence){
-        highestAttendence = attPercentage
-        topAttendence = stName;
-    }
-    let status = attPercentage>=75 ? "Good" : "Low attendence";
-    console.log("Name => ", stName);
-    console.log("Present => ", c1);
-    console.log("Absent => ", c2);
-    console.log("Attendance => ", attPercentage);
-    console.log("Status => ", status);
-    console.log("----------------")
-}
-console.log("Highest Attendence => ", topAttendence)
+};
+console.log(course.getInfo());
