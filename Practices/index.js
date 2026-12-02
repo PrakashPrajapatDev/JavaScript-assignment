@@ -1713,9 +1713,9 @@
 // console.log(student);
 // student.greet();
 
-const item = {};
-item.name = "Keyboard";
-item["unit price"] = 1500;
-item.available = true;
-item["stock count"] = 20;
-console.log(item);
+const item = { name: "Phone", price: 20000, stock: 12, available: true };
+for (const key in item) {
+  if (typeof item[key] === "number") {
+    console.log(`${key}: ${item[key]}`);
+  }
+}
