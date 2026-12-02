@@ -1713,11 +1713,9 @@
 // console.log(student);
 // student.greet();
 
-const car = {
-  brand: "Toyota",
-  model: "Corolla",
-  color: "White",
-  year: 2024,
-  automatic: true
-};
-console.log(car);
+const item = {};
+item.name = "Keyboard";
+item["unit price"] = 1500;
+item.available = true;
+item["stock count"] = 20;
+console.log(item);
