@@ -1713,9 +1713,14 @@
 // console.log(student);
 // student.greet();
 
-const item = { name: "Phone", price: 20000, stock: 12, available: true };
-for (const key in item) {
-  if (typeof item[key] === "number") {
-    console.log(`${key}: ${item[key]}`);
+const student = {
+  scores: [70, 80, 90],
+  getTotal: function () {
+    let total = 0;
+    for (const score of this.scores) {
+      total += score;
+    }
+    return total;
   }
-}
+};
+console.log(student.getTotal());
