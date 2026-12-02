@@ -1713,11 +1713,11 @@
 // console.log(student);
 // student.greet();
 
-let student = {
-    name: "Prakash Dev",
-
-    greet: function() {
-        return "Hello, my name is " + this.name;
-    }
+const car = {
+  brand: "Toyota",
+  model: "Corolla",
+  color: "White",
+  year: 2024,
+  automatic: true
 };
-console.log(student.greet());
+console.log(car);
