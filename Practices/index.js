@@ -1585,4 +1585,103 @@ for (const key in company.address) {
     console.log(key + " => " +company.address[key]);
 }
 
+const students = [
+    { name: "Neha", marks: 85 },
+    { name: "Raj", marks: 90 },
+    { name: "Amit", marks: 92 }
+];
 
+for (let i = 0; i < students.length; i++) {
+    let c = students
+    console.log(c[i].name, " => ", c[i].marks);
+}
+
+const products = [
+    { name: "Laptop", price: 799.99 },
+    { name: "Headphones", price: 49.99 },
+    { name: "Keyboard", price: 29.99 },
+    { name: "Mouse", price: 19.99 }
+];
+
+for (const product of products) {
+    console.log(`${product.name} =>  $${product.price}`);
+}
+
+let h = 0
+let t = ""
+const students = [
+    { name: "Neha", marks: 85 },
+    { name: "Raj", marks: 90 },
+    { name: "Amit", marks: 92 }
+];
+
+for (let i = 0; i < students.length; i++) {
+    let c = students[i]
+    if(c.marks>h){
+        t = c.name
+        h = c.marks
+    }
+}
+console.log(h,t)
+
+(a) Object — one employee has related details stored as named properties.
+(b) Array — a shopping cart contains multiple items in an ordered collection.
+(c) Array — city names form a list of multiple values.
+
+const book = {
+    title: "The Hobbit",
+    author: "J.R.R. Tolkien",
+    pages: 310
+};
+const books = [
+    { title: "1984", author: "George Orwell", pages: 328 },
+    { title: "Pride and Prejudice", author: "Jane Austen", pages: 432 },
+    { title: "The Little Prince", author: "Antoine de Saint-Exupéry", pages: 96 }
+];
+console.log(book);
+console.log(books);
+
+
+const s = {
+    name: "Prakash Dev",
+    age: 18,
+    course: "CSE"
+};
+console.log("name" in s);           // true
+console.log("marks" in s);          // false
+
+
+
+const student = {
+    name: "Prakash Dev",
+    age: 20,
+    course: "JavaScript",
+    city: "Nagaur"
+};
+console.log("Keys => ", Object.keys(student));
+console.log("Values => ", Object.values(student));
+console.log("Entries => ", Object.entries(student));
+
+if ("age" in student) {
+    console.log(student.age);
+} else {
+    console.log("Age not found");
+}
+
+const student = {
+    name: "Sarah",
+    scores: [85, 92, 88],
+    getAverage: function() {
+        let total = 0;
+        for (let i = 0; i < this.scores.length; i++) {
+            total += this.scores[i];
+        }
+        return total / this.scores.length;
+    }
+};
+console.log(student.getAverage());
+
+const student = { name: "Rohan" };
+const key = "name";
+console.log(student.key);   // undefined (wrong)
+console.log(student[key]);  // Rohan (correct)
