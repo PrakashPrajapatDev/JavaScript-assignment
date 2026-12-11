@@ -1841,12 +1841,308 @@
 // var jsonStr = JSON.stringify(s);
 // console.log(jsonStr);  
 
-var student = {
-    name: "Rohan",
-    address: {
-        city: "Pune",
-        pincode: 411001
-    }
-};
-console.log(student.address.city);           
-console.log(student["address"]["pincode"]);  
+// var student = {
+//     name: "Rohan",
+//     address: {
+//         city: "Pune",
+//         pincode: 411001
+//     }
+// };
+// console.log(student.address.city);           
+// console.log(student["address"]["pincode"]);  
+
+// let students = [
+//     { name: "Meera", marks: 88 },
+//     { name: "Kabir", marks: 76 },
+//     { name: "Ananya", marks: 92 }
+// ];
+// var toppers = [];
+// for (var i = 0; i < students.length; i++) {
+//     if (students[i].marks >= 85) {
+//         toppers.push(students[i]);
+//     }
+// }
+// console.log(toppers)
+
+// let students = [
+//     { name: "Meera", marks: 88 },
+//     { name: "Kabir", marks: 76 },
+//     { name: "Ananya", marks: 92 }
+// ];
+// let d = students.sort(function(a, b) {
+//     return a.marks - b.marks;
+// });
+// console.log(d)
+
+
+// let students = [
+//     { name: "Meera", marks: 88 },
+//     { name: "Kabir", marks: 76 },
+//     { name: "Ananya", marks: 92 }
+// ];
+// let d = students.sort(function(a, b) {
+//     return b.marks - a.marks;
+// });
+// console.log(d)
+
+
+
+// let num = parseInt(prompt("Enter Your Number => "))
+// let a = 10
+// let b = 0
+// try {
+//    if(b==0){
+//     throw "Dev"
+//    }
+//    console.log(a/b);
+// } catch (error) {
+//     console.log(error)
+   
+// }
+
+
+
+// function divide(a, b) {
+//   if (b === 0) {
+//     throw "Cannot divide by zero";
+//   }
+//   return a / b;
+// }
+
+// try {
+//   console.log(divide(10, 0));
+// } catch (error) {
+//   console.log("Caught:", error);
+// }
+
+// let num = parseInt(prompt("ENTER A NUMBER:"));
+
+// try {
+//     if (isNaN(num)) {
+//         throw {
+//             err_code: 403,
+//             message: "TAKE A VALID input(number)"
+//         };
+//     }
+
+//     console.log("User took a valid number", num);
+
+// } catch (error) {
+//     console.log(error.err_code);
+//     console.log(error.message);
+// }
+
+// let a = '10';
+// let b = 20;
+
+// try {
+//     if (typeof a != 'number' || typeof b != 'number') {
+//         throw {
+//             message: "Both operands should be numbers!",
+//             code: 505
+//         };
+//     }
+
+//     console.log(a + b);
+
+// } catch (err) {
+//     console.log(err.code);
+//     console.log(err.message);
+// }
+
+// let prompt = require("prompt-sync")();
+// let a = Number(prompt("Enter a valid Number 1: "));
+// let b = Number(prompt("Enter a valid Number 2: "));
+// try {
+//     if (typeof a != 'number' || typeof b != 'number') {
+//         throw {
+//             message: "Both operands should be numbers!",
+//             code: 505
+//         };
+//     }
+
+//     console.log(a + b);
+
+// } catch (err) {
+//     console.log(err.code);
+//     console.log(err.message);
+// }
+
+
+// let prompt = require("prompt-sync")();
+
+// let a = Number(prompt("Enter a valid Number 1 => "));
+// let b = Number(prompt("Enter a valid Number 2 => "));
+
+// // console.log(a * b);
+
+// try {
+//     if (typeof a != "number" || typeof b != "number") {
+//         throw { message: "Both operands should be numbers!", code: 505 };
+//     }
+
+//     console.log(a * b);
+
+// } catch (err) {
+//     console.log(err.code);
+//     console.log(err.message);
+// }
+
+// function test() {
+//     try {
+//         return (username);
+//     } catch (err) {
+//         return (err.message);
+//     } finally {
+//         console.log("Task completed!");
+//     }
+
+//     console.log("End");
+// }
+// console.log(test());
+
+// let marks = [80, 90, 70];
+// for (let i = 1; i <= marks.length; i++) {  // Starts from 1 → wrong
+//   console.log(marks[i]);
+// }
+
+
+// const greet = () => {
+//     console.log("Hello Students!");
+// };
+// greet();
+
+// let welcome = () => {
+//     console.log("Welcome to JavaScript");
+// }
+// welcome();
+
+// const add = (a, b) => {
+//     console.log(a + b);
+// };
+// add(15, 25);
+
+// const square = num => {
+//     console.log(num * num);
+// };
+// square(5);
+
+
+// const g = ( ) => {
+//     return "Dev"
+// };
+// console.log(g());
+
+// const g = ( ) => "Dev"
+// console.log(g());
+
+// const getStudent = () => ({name: "Rahul",age: 20});
+// console.log(getStudent());
+
+// const greet = (name = "Dev") => {
+//     console.log("Hello " + name);
+// };
+// greet("Prakash");
+// greet();
+
+// const numbers = [10, 20, 30, 40];
+// numbers.forEach(num => {
+//     console.log(num);
+// });
+
+
+
+// const employees = [
+//     {id: 1, name: "Rahul", department: "IT", salary: 50000},
+//     {id: 2, name: "Amit", department: "HR", salary: 35000},
+//     {id: 3, name: "Priya", department: "IT", salary: 75000},
+//     {id: 4, name: "Neha", department: "HR", salary: 45000},
+//     {id: 5, name: "Raj", department: "Sales", salary: 60000},
+//     {id: 6, name: "Simran", department: "IT", salary: 90000},
+//     {id: 7, name: "Karan", department: "Sales", salary: 40000}
+// ];
+
+// let result = {};
+
+// for (let i = 0; i < employees.length; i++) {
+//     let d = employees[i].department;
+
+//     if (result[d] == undefined) {
+//         result[d] = {total: 0, count: 0, highest: 0, name: ""};
+//     }
+
+//     result[d].total += employees[i].salary;
+//     result[d].count++;
+
+//     if (employees[i].salary > result[d].highest) {
+//         result[d].highest = employees[i].salary;
+//         result[d].name = employees[i].name;
+//     }
+// }
+
+// for (let d in result) {
+//     console.log(d);
+//     console.log("Total Salary => ", result[d].total);
+//     console.log("Average Salary => ", result[d].total / result[d].count);
+//     console.log("Highest Paid => ", result[d].name);
+// }
+
+
+// let arr = [1,4,9,16,25];
+// arr.forEach((ele,idx,arr) => {
+//     console.log(ele**(1/2))
+// })
+// console.log(arr)
+
+
+// const colors = ["Red", "Green", "Blue"];
+// colors.forEach((color, index, arr) => {
+//     console.log(color, index, arr);
+// });
+
+// let arr = [1,2,3,4]
+// let n = arr.forEach(num=>{
+//     return num**2
+// })
+// console.log(n)
+
+
+// const numbers = [1, 2, 3, 4];
+// const squares = numbers.map(num => num * num);
+// console.log(squares);
+
+// const numbers = [1, 2, 3, 4];
+// const squares = numbers.map(num => num * num);
+// console.log(squares);
+
+
+// let f = ["Apple", "Mango", "Orange"];
+// let data = f.map(fr=> fr.toUpperCase())
+// console.log(data)
+
+// let cart = {st:[{name:"Dev",age:13},{name:"Dev",age:14},{name:"Dev",age:15}]}
+// cart.st.forEach((ele,ind,arr)=>{
+//     console.log("The st => ", ind+1, "The Age => ",ele.age,)
+// })
+
+// let stname = cart.Position.st.map(sts=>st.name);
+// console.log(stname)
+
+// const cities = [1,2,3,4,5,6,7,8,9,10];
+// let f = Array.f(num=>num%2!=0);
+// console.log(f)
+
+
+// const cities = ["Ahmedabad", "Surat", "Rajkot", "Vadodara"];
+// const result = cities.filter((city, index, arr) => {
+//     return index % 2 === 0;
+// });
+// console.log(result);
+
+
+// let cart = {st:[{name:"Dev",age:13},{name:"Dev",age:14},{name:"Dev",age:15}]}
+// cart.st.forEach((ele,ind,arr)=>{
+//     console.log("The st => ", ind+1, "The Age => ",ele.age,)
+// })
+
+// let expp = cart.p
