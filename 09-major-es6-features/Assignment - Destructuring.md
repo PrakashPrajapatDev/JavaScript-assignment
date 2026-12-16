@@ -5,6 +5,18 @@
 ## **1. Array Destructuring**
 
 1. What is array destructuring in JavaScript? Why do we use it?
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 2. Predict the output of the following code:
    ```
    let employee = ["Riya", 25, "Developer"];
@@ -15,6 +27,18 @@
    console.log(age);
    console.log(role);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 3. Find and correct the error in the following code:
    ```
    let colors = ["Red", "Green", "Blue"];
@@ -23,18 +47,90 @@
 
    console.log(first, second, third);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 4. Create an array containing a product's name, price, and quantity. Use array destructuring to store these values in separate variables and print them.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 5. Given an array of five programming languages, use array destructuring to extract the first three languages into separate variables. Display them.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 6. Consider the following array:
    ```
    let employee = ["Karan", "IT", 25000, "Ahmedabad"];
    ```
    Use array destructuring to extract the employee's name, salary, and city into separate variables without directly accessing array indexes.
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 7. Create an array containing the details of a book: title, author, price, and publication year. Use array destructuring to extract all four values and display them in a meaningful sentence.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 
 ## **2. Skip Values in Array Destructuring**
 
 1. How can we skip elements while using array destructuring? Explain with an example.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 2. Predict the output:
    ```
    let numbers = [10, 20, 30, 40, 50];
@@ -45,6 +141,18 @@
    console.log(third);
    console.log(fifth);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 3. Find and correct the mistake in the following code to extract the first and third elements:
    ```
    let fruits = ["Apple", "Mango", "Orange"];
@@ -54,21 +162,93 @@
    console.log(first);
    console.log(third);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 4. Given the following array, extract only the first and fourth elements using destructuring:
    ```
    let subjects = ["Maths", "Science", "English", "Computer", "Physics"];
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 5. Given an array containing a person's name, age, gender, city, and profession, use destructuring to extract only the name, city, and profession.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 6. Consider the following array:
    ```
    let details = ["Laptop", 45000, "Dell", 2, "Electronics"];
    ```
    Use destructuring to extract the product name, brand, and category. Skip the remaining values.
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 7. Create an array containing seven days of the week. Use destructuring to extract the first, third, fifth, and seventh days. Skip the remaining elements and display the extracted values.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 
 ## **3. Default Values in Array Destructuring**
 
 1. What are default values in array destructuring? When are they used?
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 2. Predict the output:
    ```
    let employee = ["Amit"];
@@ -78,6 +258,18 @@
    console.log(name);
    console.log(department);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 3. Find and correct the mistake in the following code:
    ```
    let product = ["Mobile"];
@@ -88,7 +280,31 @@
    console.log(price);
    ```
    The expected output for `price` is `15000`. Rewrite the code correctly.
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 4. Create an array containing only a person's name and use destructuring to extract their name, age, and city. Set default values of `20` for age and `"Surat"` for city.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 5. Given the following array, use destructuring with default values for missing elements:
    ```
    let laptop = ["HP", 55000];
@@ -97,6 +313,18 @@
    // Default RAM = "8GB"
    // Default storage = "512GB"
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 6. Predict the output and explain why the default value is used only for the missing element:
    ```
    let data = ["JavaScript", undefined, null];
@@ -107,11 +335,47 @@
    console.log(version);
    console.log(category);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 7. Create an array containing a student's name and marks. Use destructuring to extract the name, marks, and grade. If the grade is missing, assign `"Not Assigned"` as the default value. Display all three values.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 
 ## **4. Swap Variables Using Destructuring**
 
 1. What is variable swapping? How can we swap two variables using array destructuring without using a third variable?
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 2. Predict the output:
    ```
    let x = 50;
@@ -122,6 +386,18 @@
    console.log(x);
    console.log(y);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 3. Find and correct the error in the following code to swap the values of `a` and `b`:
    ```
    let a = 15;
@@ -131,7 +407,31 @@
 
    console.log(a, b);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 4. Create two variables `firstName` and `lastName`. Swap their values using destructuring and display the updated values.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 5. Given three variables `a`, `b`, and `c`, rotate their values using destructuring.
 
    Initial values:
@@ -146,6 +446,18 @@
    b = 10
    c = 20
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 6. Consider the following code:
    ```
    let x = 5;
@@ -153,6 +465,18 @@
    let z = 15;
    ```
    Swap the values of `x` and `z` without changing the value of `y`. Do not use a third variable.
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 7. Create a JavaScript program with three variables storing the scores of three players. Rotate their scores so that:
    - Player 1 gets Player 3's score.
    - Player 2 gets Player 1's score.
@@ -160,9 +484,33 @@
 
    Use destructuring and display the updated scores.
 
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
+
 ## **5. Rest Operator (**`...`**) in Array Destructuring**
 
 1. What is the rest operator in array destructuring? Why do we use `...`?
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 2. Predict the output:
    ```
    let numbers = [5, 10, 15, 20, 25];
@@ -173,6 +521,18 @@
    console.log(second);
    console.log(remaining);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 3. Find and correct the error in the following code:
    ```
    let subjects = ["Maths", "English", "Science", "Computer"];
@@ -182,13 +542,61 @@
    console.log(first);
    console.log(remaining);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 4. Given an array of six city names, use destructuring to extract the first two cities separately and store all remaining cities in another array.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 5. Given the following array:
    ```
    let marks = [85, 90, 78, 92, 88, 95];
    ```
    Use destructuring to extract the first mark and the remaining marks into a separate array.
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 6. Create an array containing eight student names. Use destructuring to extract the first, second, and third students separately. Store all the remaining students in an array and display it.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 7. Consider the following array:
    ```
    let products = ["Laptop", "Mobile", "Tablet", "Keyboard", "Mouse", "Monitor"];
@@ -200,9 +608,33 @@
 
    Display all three variables.
 
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
+
 ## **6. Object Destructuring**
 
 1. What is object destructuring in JavaScript? How is it different from array destructuring?
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 2. Predict the output:
    ```
    let car = {
@@ -217,6 +649,18 @@
    console.log(model);
    console.log(year);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 3. Find and correct the error in the following code:
    ```
    let employee = {
@@ -229,7 +673,31 @@
 
    console.log(employeeName, salary, department);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 4. Create an object `mobile` containing `brand`, `model`, `price`, and `color`. Use object destructuring to extract all the properties into separate variables and display them.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 5. Given the following object, extract only `name` and `city` using object destructuring:
    ```
    let person = {
@@ -240,6 +708,18 @@
        country: "India"
    };
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 6. Consider the following object:
    ```
    let course = {
@@ -250,11 +730,47 @@
    };
    ```
    Use object destructuring to extract `courseName`, `fees`, and `mode`. Do not follow the order in which the properties are written in the object.
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 7. Create an object `movie` containing `name`, `director`, `rating`, and `releaseYear`. Use object destructuring to extract the details and display them in a meaningful sentence.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 
 ## **7. Rename Variables in Object Destructuring**
 
 1. What is variable renaming in object destructuring? Why do we use it?
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 2. Predict the output:
    ```
    let user = {
@@ -267,6 +783,18 @@
    console.log(userName);
    console.log(userAge);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 3. Find and correct the error in the following code:
    ```
    let product = {
@@ -279,6 +807,18 @@
    console.log(name);
    console.log(price);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 4. Given the following object, extract `name` as `customerName` and `city` as `customerCity`:
    ```
    let customer = {
@@ -287,7 +827,31 @@
        age: 25
    };
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 5. Create an object `teacher` with properties `name`, `subject`, and `experience`. Use destructuring to rename them as `teacherName`, `subjectName`, and `yearsOfExperience`. Display the renamed variables.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 6. Consider the following object:
    ```
    let laptop = {
@@ -298,11 +862,47 @@
    };
    ```
    Extract the properties using destructuring and rename them as `laptopBrand`, `laptopPrice`, `cpu`, and `memory`. Display the values.
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 7. Create two objects `student` and `teacher`. Both objects should contain a property named `name`. Use destructuring to extract their names into different variables (`studentName` and `teacherName`) and display both names.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 
 ## **8. Default Values in Object Destructuring**
 
 1. What are default values in object destructuring? When does JavaScript use a default value?
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 2. Predict the output:
    ```
    let employee = {
@@ -314,6 +914,18 @@
    console.log(name);
    console.log(salary);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 3. Find and correct the mistake in the following code:
    ```
    let user = {
@@ -326,7 +938,31 @@
    console.log(role);
    ```
    The expected output for `role` is `"Admin"`.
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 4. Create an object `student` containing only `name` and `branch`. Use destructuring to extract `name`, `branch`, and `semester`. Set the default value of `semester` to `3`.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 5. Given the following object, use destructuring with default values:
    ```
    let order = {
@@ -337,6 +973,18 @@
    // Extract product, quantity and deliveryStatus.
    // Default deliveryStatus = "Pending"
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 6. Predict the output and explain the difference between a missing property and a property containing `null`.
    ```
    let user = {
@@ -350,11 +998,47 @@
    console.log(city);
    console.log(country);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 7. Create an object `event` containing `eventName` and `location`. Use destructuring to extract `eventName`, `location`, `date`, and `organizer`. Set default values of `"Not Announced"` for `date` and `"College Committee"` for `organizer`. Display all four details.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 
 ## **9. Nested Object Destructuring**
 
 1. What is nested object destructuring? Why do we use it when working with nested objects?
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 2. Predict the output:
    ```
    let employee = {
@@ -370,6 +1054,18 @@
    console.log(city);
    console.log(state);
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 3. Find and correct the error in the following code:
    ```
    let company = {
@@ -385,6 +1081,18 @@
    console.log(city);
    ```
    The expected output should be `Pune`.
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 4. Given the following object, use nested destructuring to extract the employee's street and city:
    ```
    let employee = {
@@ -395,12 +1103,36 @@
        }
    };
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 5. Create an object `school` containing:
    - `schoolName`
    - `principal` object with `name` and `experience`
    - `location` object with `city` and `state`
 
    Use nested destructuring to extract and display the principal's name and school's city.
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 6. Consider the following object:
    ```
    let product = {
@@ -416,13 +1148,50 @@
    };
    ```
    Use nested destructuring to extract `name`, `screen`, `resolution`, `wifi`, and `bluetooth` into separate variables. Display them.
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 7. Create an object `college` containing `collegeName`, `department`, and `contact`. The `department` object should contain `departmentName` and `hod`. The `contact` object should contain `email` and `phone`.
 
    Use nested destructuring to extract all the details into separate variables and display them.
 
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
+
 ## **10. Destructuring in Function Parameters**
 
 1. What is destructuring in function parameters? Why is it useful when passing objects to functions?
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 2. Predict the output:
    ```
    function display({ name, city }) {
@@ -434,6 +1203,18 @@
        city: "Mumbai"
    });
    ```
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 3. Find and correct the error in the following code:
    ```
    function showProduct({ name, price }) {
@@ -444,8 +1225,44 @@
    showProduct("Laptop", 50000);
    ```
    The function should display `Laptop` and `50000`.
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 4. Create a function `showEmployee()` that accepts an object containing `name`, `department`, and `salary` as parameters. Use destructuring directly in the function parameters and display all the details.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 5. Create a function `displayBook()` that accepts an object containing `title`, `author`, and `price`. Use parameter destructuring to display the book details.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 6. Consider the following function:
    ```
    function calculateBill({ price, quantity, discount }) {
@@ -455,8 +1272,31 @@
    Complete the function using parameter destructuring. Calculate the final bill amount after subtracting the discount.
 
    Call the function with an object containing all three properties.
+   
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 7. Create a function `displayStudent()` that accepts a student object containing `name`, `branch`, and a nested `address` object with `city` and `state`.
 
    Use nested destructuring directly in the function parameters to display the student's name, branch, city, and state.
 
 **Note:** Students should write complete JavaScript code for programming questions and mention the output wherever required.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
