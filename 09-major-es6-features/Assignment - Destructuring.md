@@ -43,10 +43,9 @@ Output:
 
 ```js
 
-
-=>
-
-
+Riya
+25
+Developer
 
 ```
 
@@ -62,11 +61,14 @@ Output:
 Output:
 
 ```js
-
+let colors = ["Red", "Green", "Blue"];
+let [first, second, third] = colors;
+console.log(first, second, third);
 
 =>
 
-
+Red Green Blue
+[]
 
 ```
 
@@ -75,11 +77,19 @@ Output:
 Output:
 
 ```js
+let product = ["Laptop", 45000, 2];
 
+let [name, price, quantity] = product;
+
+console.log("Product Name:", name);
+console.log("Product Price:", price);
+console.log("Quantity:", quantity);
 
 =>
 
-
+Product Name: Laptop
+Product Price: 45000
+Quantity: 2
 
 ```
 
@@ -88,11 +98,24 @@ Output:
 Output:
 
 ```js
+let languages = [
+    "JavaScript",
+    "Python",
+    "Java",
+    "C++",
+    "PHP"
+];
 
+let [first, second, third] = languages;
+console.log(first);
+console.log(second);
+console.log(third);
 
 =>
 
-
+JavaScript
+Python
+Java
 
 ```
 
@@ -105,11 +128,19 @@ Output:
 Output:
 
 ```js
+let employee = ["Karan", "IT", 25000, "Ahmedabad"];
 
+let [name, department, salary, city] = employee;
+
+console.log("Name:", name);
+console.log("Salary:", salary);
+console.log("City:", city);
 
 =>
 
-
+Name: Karan
+Salary: 25000
+City: Ahmedabad
 
 ```
 
@@ -118,11 +149,19 @@ Output:
 Output:
 
 ```js
+let book = ["JavaScript", "John", 500, 2024];
 
+let [title, author, price, year] = book;
+
+console.log(
+    `Book name is ${title}, written by ${author}.
+Price is ${price} and publication year is ${year}.`
+);
 
 =>
 
-
+Book name is JavaScript, written by John.
+Price is 500 and publication year is 2024.
 
 ```
 
@@ -134,11 +173,26 @@ Output:
 Output:
 
 ```js
+We can skip elements in array destructuring by using commas (,) without writing a variable name for the element we want to skip.
 
+let numbers = [10, 20, 30, 40, 50];
+let [first, , third, , fifth] = numbers;
+
+console.log(first);
+console.log(third);
+console.log(fifth);
 
 =>
 
+10
+30
+50
 
+- first = 10
+- Second element is skipped.
+- third = 30
+- Fourth element is skipped.
+- fifth = 50
 
 ```
 
@@ -157,10 +211,9 @@ Output:
 
 ```js
 
-
-=>
-
-
+10
+30
+50
 
 ```
 
@@ -177,11 +230,17 @@ Output:
 Output:
 
 ```js
+let fruits = ["Apple", "Mango", "Orange"];
 
+let [first, , third] = fruits;
+
+console.log(first);
+console.log(third);
 
 =>
 
-
+Apple
+Orange
 
 ```
 
@@ -193,11 +252,23 @@ Output:
 Output:
 
 ```js
+let subjects = [
+    "Maths",
+    "Science",
+    "English",
+    "Computer",
+    "Physics"
+];
 
+let [first, , , fourth] = subjects;
+
+console.log("First Subject:", first);
+console.log("Fourth Subject:", fourth);
 
 =>
 
-
+First Subject: Maths
+Fourth Subject: Computer
 
 ```
 
@@ -206,11 +277,25 @@ Output:
 Output:
 
 ```js
+let person = [
+    "Prakash",
+    20,
+    "Male",
+    "Nagaur",
+    "Developer"
+];
 
+let [name, , , city, profession] = person;
+
+console.log("Name:", name);
+console.log("City:", city);
+console.log("Profession:", profession);
 
 =>
 
-
+Name: Prakash
+City: Nagaur
+Profession: Developer
 
 ```
 
@@ -223,11 +308,25 @@ Output:
 Output:
 
 ```js
+let details = [
+    "Laptop",
+    45000,
+    "Dell",
+    2,
+    "Electronics"
+];
 
+let [productName, , brand, , category] = details;
+
+console.log("Product Name:", productName);
+console.log("Brand:", brand);
+console.log("Category:", category);
 
 =>
 
-
+Product Name: Laptop
+Brand: Dell
+Category: Electronics
 
 ```
 
@@ -236,11 +335,29 @@ Output:
 Output:
 
 ```js
+let days = [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+];
 
+let [first, , third, , fifth, , seventh] = days;
+
+console.log("First Day:", first);
+console.log("Third Day:", third);
+console.log("Fifth Day:", fifth);
+console.log("Seventh Day:", seventh);
 
 =>
 
-
+First Day: Monday
+Third Day: Wednesday
+Fifth Day: Friday
+Seventh Day: Sunday
 
 ```
 
