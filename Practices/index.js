@@ -2333,7 +2333,75 @@
 // console.log(name);    
 // console.log(details);  
 
-const greet = () => {
-    console.log("Hello Students!");
+// const greet = () => {
+//     console.log("Hello Students!");
+// };
+// greet();
+
+
+// const name = "Prakash Dev";
+// const age = 19;
+
+// const student = {
+//   name: name,
+//   age: age
+// };
+// console.log(student)
+
+// const name = "Prakash Dev";
+// const age = 19;
+
+// const student = {
+//   name,
+//   age
+// };
+// console.log(student)
+
+// function c(b,m,t){
+//     return {b,m,t};
+// }
+// let c1 = c("T","f","p")
+// console.log(c1)
+
+// const student = {
+//     name:"Prakash Dev",
+//   greet() {
+//     return `Hi, I Am ${this.name}`
+//   }
+// };
+// console.log(student.greet())
+
+// const student = {
+//     name:"Prakash Dev",
+//   greet:()=> {
+//     return `Hi, I Am ${this.name}`
+//   }
+// };
+// console.log(student.greet())
+
+// const key = "age";
+// const student = {
+//   name: "Prakash Dev",
+//   [key]: 18
+// };
+// console.log(student); 
+
+// const n = 1;
+// const obj = {
+//   ["item" + (n)]: "Laptop",
+//   ["item" + (n + 1)]: "Keyboard"
+// };
+// console.log(obj)
+
+const name = "Prakash Dev";
+const age = 18;
+const subject = "Maths";
+const student = {
+  name,              
+  age,
+  [subject]: 90,     
+  greet() {            
+    console.log(`Hi, I am ${this.name}`);
+  }
 };
-greet();
+student.greet();

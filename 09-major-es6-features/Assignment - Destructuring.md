@@ -9,11 +9,22 @@
 Output:
 
 ```js
+Array Destructuring is an ES6 feature in JavaScript. It allows us to extract values from an array and store them in separate variables easily.
 
+let student = ["Prakash", 20, "Developer"];
+let [name, age, role] = student;
+console.log(name);
+console.log(age);
+console.log(role);
 
 =>
 
+Prakash
+20
+Developer
 
+1. It makes code shorter and easier.
+2. It helps extract values from arrays easily.
 
 ```
 
