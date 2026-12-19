@@ -2393,15 +2393,43 @@
 // };
 // console.log(obj)
 
-const name = "Prakash Dev";
-const age = 18;
-const subject = "Maths";
-const student = {
-  name,              
-  age,
-  [subject]: 90,     
-  greet() {            
-    console.log(`Hi, I am ${this.name}`);
-  }
-};
-student.greet();
+// const name = "Prakash Dev";
+// const age = 18;
+// const subject = "Maths";
+// const student = {
+//   name,              
+//   age,
+//   [subject]: 90,     
+//   greet() {            
+//     console.log(`Hi, I am ${this.name}`);
+//   }
+// };
+// student.greet();
+
+
+let pi = 3.14
+function greet(){
+    console.log("Prakash Dev")
+}
+function add(a,b){
+    console.log(a+b)
+}
+export {greet,add};
+export default pi;
+
+
+
+
+
+
+
+
+
+
+
+
+// import say, { get, a, b} from "./ou.js";
+// console.log(get());
+// console.log(say());
+// console.log(a);
+// console.log(b)
